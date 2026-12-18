@@ -1,0 +1,16 @@
+{
+  "short_name": "Steven App",
+  "name": "Steven App",
+  "description": "Rutinas, tiempo libre y tareas, paso a paso.",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" }
+  ],
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#0b1124",
+  "theme_color": "#0b1124",
+  "display": "standalone",
+  "orientation": "portrait"
+}

@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Cada familia guarda sus datos bajo su código de 20 caracteres.
+    // Solo quien conoce el código puede leer o escribir; nadie puede listar los códigos.
+    match /familias/{codigo} {
+      allow get, write: if codigo.matches('^[A-Z0-9]{5}-[A-Z0-9]{5}-[A-Z0-9]{5}-[A-Z0-9]{5}$');
+      match /{coleccion}/{doc} {
+        allow read, write: if codigo.matches('^[A-Z0-9]{5}-[A-Z0-9]{5}-[A-Z0-9]{5}-[A-Z0-9]{5}$')
+                           && coleccion in ['routines', 'tasks', 'days'];
+      }
+    }
+  }
+}
