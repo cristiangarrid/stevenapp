@@ -1,6 +1,6 @@
 // Guarda la app en el equipo para que abra rápido y sin internet.
 // Cada vez que hay conexión, baja la versión nueva para la próxima apertura.
-const CACHE = 'steven-app-v1';
+const CACHE = 'steven-app-v2';
 const FILES = ['./', 'index.html', 'config.js', 'manifest.json', 'icon-192.png', 'icon-512.png',
   'vendor/firebase-app-compat.js', 'vendor/firebase-firestore-compat.js'];
 self.addEventListener('install', e => {
